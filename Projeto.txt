@@ -1,3 +1,2 @@
 Segunda aula pratica de GIT
 
-Aviso: Criar um README.md
